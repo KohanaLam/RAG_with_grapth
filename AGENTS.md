@@ -30,6 +30,11 @@
 - 第二阶段仅对高价值装配知识建图。
 - 第三阶段再做文本检索与图谱检索融合。
 
+## 当前知识来源
+- 当前首批知识源为根目录教材：`机械装配技术.pdf`
+- 当前默认处理对象就是这本教材，后续 OCR、清洗、分块、建库、评测都先围绕它展开
+- 如果后续新增论文、工艺卡、操作手册，统一先登记到 `docs/project/source_corpus.md`
+
 ## 协作规则
 - 一次只推进一个阶段或一个明确子任务。
 - 每完成一个阶段，先验证，再更新文档。
@@ -40,6 +45,7 @@
 ## 目录说明
 - `AGENTS.md`：项目总入口，只保留目的、目标、方法、目录和协作约束。
 - `docs/project/`：项目路线、阶段计划、阶段总结规范。
+- `docs/project/source_corpus.md`：记录当前知识来源、文件位置、处理优先级和用途。
 - `docs/methods/`：核心方法文档，如分块策略、图谱 schema、检索方案。
 - `docs/evaluation/`：评测任务、指标和实验记录规范。
 - `docs/superpowers/specs/`：面向实现前的设计说明。
@@ -57,7 +63,8 @@
 ## 阅读顺序
 1. 先看 `docs/project/task_plan.md`
 2. 再看 `docs/project/roadmap.md`
-3. 方法实现前分别查看：
+3. 再看 `docs/project/source_corpus.md`
+4. 方法实现前分别查看：
    - `docs/methods/chunking.md`
    - `docs/methods/graph_schema.md`
    - `docs/evaluation/eval_plan.md`
