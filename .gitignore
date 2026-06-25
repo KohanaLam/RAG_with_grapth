@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Project temp files
+tmp/
+logs/
+*.log
+
+# OCR intermediate outputs
+ocr_output/
+ocr_cleaned/
+
+# Chunk and retrieval artifacts
+rag_chunks/
+vector_db/
+graph_rag_results/
+assembly_graph/
+evaluation/
+
+# Model and embedding caches
+.cache/
+huggingface/
+hf_cache/
+
